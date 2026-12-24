@@ -3,7 +3,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-DATA = Path(__file__).parent / "data" / "all_stocks_5yr.csv"
+DATA = Path(__file__).parent / "all_stocks_5yr.csv.gz"
 SPLIT = pd.Timestamp("2016-08-09")
 FEE = 0.001
 DEFAULT = ["AAPL", "MSFT", "AMZN", "GOOGL", "NVDA"]
